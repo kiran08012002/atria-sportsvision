@@ -1,4 +1,4 @@
-# Byte-compiled / optimized / DLL files
+﻿# Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
 *$py.class
@@ -229,4 +229,3 @@ runs/
 *.zip
 .env
 
-Add-Content -Path .gitignore -Value "`ndata/`nruns/`n*.pt`n*.mp4`n*.zip`n.env"
