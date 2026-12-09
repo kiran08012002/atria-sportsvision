@@ -1,9 +1,7 @@
-@'
-ultralytics
+﻿ultralytics
 roboflow
 opencv-python
 pyyaml
 matplotlib
 numpy
 pandas
-'@ | Set-Content -Path requirements.txt -Encoding utf8
