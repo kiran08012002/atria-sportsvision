@@ -1,1 +1,2 @@
 # atria-sportsvision
+Add-Content -Path README.md -Value "`n## Metrics`n- Detection mAP50 per class, plus small-ball recall`n- Tracking ID switches`n- Team-label accuracy`n- Shot-suggestion precision/recall"

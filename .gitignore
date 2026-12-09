@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+data/
+runs/
+*.pt
+*.mp4
+*.zip
+.env
+
+Add-Content -Path .gitignore -Value "`ndata/`nruns/`n*.pt`n*.mp4`n*.zip`n.env"
