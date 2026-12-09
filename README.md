@@ -1,2 +1,9 @@
-# atria-sportsvision
-Add-Content -Path README.md -Value "`n## Metrics`n- Detection mAP50 per class, plus small-ball recall`n- Tracking ID switches`n- Team-label accuracy`n- Shot-suggestion precision/recall"
+﻿# atria-sportsvision
+
+Basketball computer-vision project: detection, tracking, team labelling and shot suggestions.
+
+## Metrics
+- Detection mAP50 per class, plus small-ball recall
+- Tracking ID switches
+- Team-label accuracy
+- Shot-suggestion precision/recall
